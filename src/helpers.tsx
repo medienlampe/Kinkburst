@@ -44,7 +44,7 @@ export const boardTitle = (persons: Person[], lng?: string): string => {
     return BOARD_NAME;
   }
 
-  const t = (key: string): string => i18n.t(key, lng ? { lng } : undefined);
+  const t = (key: string): string => i18n.t(key, { lng });
   const list = names.slice(0, -1).join(", ") + " " + t("board.and") + " " + names[names.length - 1];
   return `${BOARD_NAME} (${t("board.for")} ${list})`;
 }

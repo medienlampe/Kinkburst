@@ -4,7 +4,7 @@ import { STATUS_I18N_KEYS, SUPPORTED_LANGUAGES, type StatusValue } from "../cons
 // The label of a status in the given language (defaults to the active UI
 // language). Labels come from the locale files via i18next.
 export const statusLabel = (value: StatusValue, lng?: string): string => {
-  return i18n.t(STATUS_I18N_KEYS[value], lng ? { lng } : undefined);
+  return i18n.t(STATUS_I18N_KEYS[value], { lng });
 };
 
 // Matches a status label written in any supported language
